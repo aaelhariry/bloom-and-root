@@ -2,8 +2,6 @@
 
 **Bring Nature Closer** is an interactive botanical storefront for India. Browse plants, flowers and home decor, build a custom bouquet and try a simulated checkout with prices in INR.
 
-[View BLOOM & ROOT live on Vercel](https://bloom-and-root.vercel.app/)
-
 ## Explore the storefront
 
 - Search by tag, filter and sort products, switch views and save favourites.
@@ -16,11 +14,9 @@
 Use Node.js 22.17 and npm. From the project root, run
 
 ```sh
-npm ci
+npm i
 npm run dev
 ```
-
-Open [localhost:3000](http://localhost:3000). Use fictional details when trying login and checkout.
 
 ## Build and verification
 ```sh
